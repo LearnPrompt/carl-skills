@@ -1,0 +1,9 @@
+{
+  "x": 72,
+  "y": 34,
+  "width": 1273,
+  "height": 948,
+  "referenceScreen": { "width": 1512, "height": 982 },
+  "hotkey": { "keyCode": 20, "control": true, "option": true, "command": false, "shift": false },
+  "captureHotkey": { "keyCode": 20, "control": true, "option": true, "command": false, "shift": true }
+}

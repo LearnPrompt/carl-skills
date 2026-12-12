@@ -5,8 +5,8 @@
 #### 我自己真实跑通、反复用过的AI工作流，都收在这里
 
 [![License](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](./LICENSE)
-[![Workflows](https://img.shields.io/badge/Workflows-17-3B82F6?style=for-the-badge)](#-skills)
-[![Skills](https://img.shields.io/badge/Skills-22-10B981?style=for-the-badge)](./registry.json)
+[![Workflows](https://img.shields.io/badge/Workflows-18-3B82F6?style=for-the-badge)](#-skills)
+[![Skills](https://img.shields.io/badge/Skills-23-10B981?style=for-the-badge)](./registry.json)
 [![Registry](https://img.shields.io/badge/Registry-catalog--first-F59E0B?style=for-the-badge)](./registry.json)
 [![First Star](https://img.shields.io/badge/First_Star-Humanize_PPT-8B5CF6?style=for-the-badge)](https://github.com/LearnPrompt/humanize-ppt)
 
@@ -47,6 +47,7 @@
 | 🔁 [**skill-sync**](#skill-sync) | [![](https://img.shields.io/github/stars/LearnPrompt/skill-sync?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/skill-sync) | 把多端Agent skills整理成一个可信来源 | [canonical](https://github.com/LearnPrompt/skill-sync) |
 | 🧭 [**Skill 瘦身**](#skill-slimming) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | 把Agent能力整理成全局、项目和按需触发 | [collection-native](./skills/ops/skill-slimming/SKILL.md) |
 | 🗂️ [**文件整理 carl-file-organizer**](#carl-file-organizer) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | 先看后动的文件整理与磁盘盘点，只读扫出方案，三色分级，网页上点头才动 | [collection-native](./skills/ops/carl-file-organizer/SKILL.md) |
+| ⌨️ [**4:3 窗口快捷键 Window43**](#window43) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | macOS 小工具，一个快捷键把窗口摆回录屏位置和大小，默认4:3，换屏幕自动适配 | [collection-native](./skills/ops/window43/SKILL.md) |
 | 🏮 [**阿福 afu**](#afu-llm-todo) | [![](https://img.shields.io/github/stars/LearnPrompt/afu-llm-todo?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/afu-llm-todo) | Obsidian收件箱管家，Inbox到Wiki到待办到周历一条线 | [canonical](https://github.com/LearnPrompt/afu-llm-todo) |
 | 📜 [**蔡伦 cailun**](#cailun) | [![](https://img.shields.io/github/stars/LearnPrompt/cailun-skill?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/cailun-skill) | 把对话里聊出来的结论，3秒造成一页能传阅的单文件纸 | [canonical](https://github.com/LearnPrompt/cailun-skill) |
 | ⛰️ [**愚公 yugong**](#loop-engineering) | [![](https://img.shields.io/github/stars/LearnPrompt/loop-engineering?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/loop-engineering) | Loop工程方法论，把模糊目标改造成带验证门的自动循环 | [canonical](https://github.com/LearnPrompt/loop-engineering) |
@@ -567,6 +568,43 @@ npx skills add LearnPrompt/carl-skills --skill carl-file-organizer -g
 [![Install](https://img.shields.io/badge/Install-skill_folder-10B981?style=flat-square)](./skills/ops/carl-file-organizer/SKILL.md)
 
 → [SKILL.md](./skills/ops/carl-file-organizer/SKILL.md) · [skill 目录](./skills/ops/carl-file-organizer/)
+
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+
+<a id="window43"></a>
+
+### ⌨️ 4:3 窗口快捷键 Window43
+
+> *录屏最烦的不是录，是每次开录前都要手动把窗口拖回同一个位置、同一个大小。*
+
+一个常驻后台的 macOS 小工具。你把窗口摆成想要的样子，按一次 `Control+Option+Shift+3` 捕获，它就记住位置和大小；之后在任何 App 里按 `Control+Option+3`，最前面的窗口立刻回到那个位置。默认比例 4:3，录教程视频正好。
+
+参考窗口是你自己捕获的，不写死在代码里。同分辨率的屏幕上按原样放回，换了屏幕（比如接外接显示器）就保持宽高比、在可见区域里尽量放大，所以别人的屏幕也能直接用。
+
+**适合**
+
+- 经常录屏、做教程，希望每次窗口位置和大小一致
+- 想要一个不占 Dock、开机自启、一个快捷键搞定的小工具
+
+**不适合**
+
+- 想要完整的窗口管理器（分屏、网格、多布局），它只管一个参考尺寸
+- 非 macOS 系统
+
+```bash
+npx skills add LearnPrompt/carl-skills --skill window43 -g
+```
+
+装完需要在「系统设置 → 隐私与安全性 → 辅助功能」里给它授权，编译和开机自启一条 `bash scripts/install.sh` 搞定。
+
+[![Repo](https://img.shields.io/badge/GitHub-carl--skills-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/carl-skills)
+[![Install](https://img.shields.io/badge/Install-skill_folder-10B981?style=flat-square)](./skills/ops/window43/SKILL.md)
+
+→ [SKILL.md](./skills/ops/window43/SKILL.md) · [README](./skills/ops/window43/README.md) · [skill 目录](./skills/ops/window43/)
 
 </td></tr>
 </table>
