@@ -5,8 +5,8 @@
 #### 我自己真实跑通、反复用过的AI工作流，都收在这里
 
 [![License](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](./LICENSE)
-[![Workflows](https://img.shields.io/badge/Workflows-20-3B82F6?style=for-the-badge)](#-skills)
-[![Skills](https://img.shields.io/badge/Skills-25-10B981?style=for-the-badge)](./registry.json)
+[![Workflows](https://img.shields.io/badge/Workflows-18-3B82F6?style=for-the-badge)](#-skills)
+[![Skills](https://img.shields.io/badge/Skills-24-10B981?style=for-the-badge)](./registry.json)
 [![Registry](https://img.shields.io/badge/Registry-catalog--first-F59E0B?style=for-the-badge)](./registry.json)
 [![First Star](https://img.shields.io/badge/First_Star-Humanize_PPT-8B5CF6?style=for-the-badge)](https://github.com/LearnPrompt/humanize-ppt)
 
@@ -35,26 +35,23 @@
 | 名字 | Star | 一句话 | 安装来源 |
 |---|---|---|---|
 | 🛰️ [**ai-news-radar**](#ai-news-radar) | [![](https://img.shields.io/github/stars/LearnPrompt/ai-news-radar?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/ai-news-radar) | 24小时AI/科技信息雷达，持续追踪高信号更新 | [canonical](https://github.com/LearnPrompt/ai-news-radar) |
-| 🪚 [**鲁班 luban**](#luban) | [![](https://img.shields.io/github/stars/LearnPrompt/luban-skill?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/luban-skill) | 把能用的skill打磨成能被装、能传播、能验证的公共资产 | [canonical](https://github.com/LearnPrompt/luban-skill) |
 | 🎯 [**humanize-ppt**](#humanize-ppt) | [![](https://img.shields.io/github/stars/LearnPrompt/humanize-ppt?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/humanize-ppt) | 先把资料变成人愿意听的PPT主线，再交给下游工具生成页面 | [canonical](https://github.com/LearnPrompt/humanize-ppt) |
+| 🪚 [**鲁班 luban**](#luban) | [![](https://img.shields.io/github/stars/LearnPrompt/luban-skill?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/luban-skill) | 把能用的skill打磨成能被装、能传播、能验证的公共资产 | [canonical](https://github.com/LearnPrompt/luban-skill) |
 | 🧩 [**cc-harness-skills**](#cc-harness-skills) | [![](https://img.shields.io/github/stars/LearnPrompt/cc-harness-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/cc-harness-skills) | 一套Agent工作底座，记忆、压缩、协调、验证、主动模式一起用 | [canonical](https://github.com/LearnPrompt/cc-harness-skills) |
 | 🏘️ [**skillrush-town**](#skillrush-town) | [![](https://img.shields.io/github/stars/LearnPrompt/skillrush-town?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/skillrush-town) | 淘金小镇，追踪ClawHub Top100和潜力Skill变化 | [canonical](https://github.com/LearnPrompt/skillrush-town) |
-| 📚 [**carl-weread**](#carl-weread) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-weread?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-weread) | 微信读书行动型阅读教练，按当前问题推荐今天读的一小节 | [canonical](https://github.com/LearnPrompt/carl-weread) |
-| 🔪 [**庖丁 paoding**](#paoding) | [![](https://img.shields.io/github/stars/LearnPrompt/paoding-skill?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/paoding-skill) | 零API拆解任何博主的爆款打法，蒸馏成可安装的内容教练 | [canonical](https://github.com/LearnPrompt/paoding-skill) |
-| 🤝 [**搭子 dazi**](#partner-skill) | [![](https://img.shields.io/github/stars/LearnPrompt/partner-skill?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/partner-skill) | 让Claude和Codex结对开发，分工、互查、合并一条线 | [canonical](https://github.com/LearnPrompt/partner-skill) |
-| ✍️ [**x-article-publisher**](#x-article-publisher) | [![](https://img.shields.io/github/stars/LearnPrompt/x-article-publisher-skill?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/x-article-publisher-skill) | 把飞书或本地Markdown文章发布到X Articles草稿 | [canonical](https://github.com/LearnPrompt/x-article-publisher-skill) |
-| 📥 [**微信公众号视频下载**](#wechat-article-video-download) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | 给一个公众号文章链接，按正文序号抓出视频并验证文件 | [collection-native](./skills/media/wechat-article-video-download/SKILL.md) |
-| 🔁 [**skill-sync**](#skill-sync) | [![](https://img.shields.io/github/stars/LearnPrompt/skill-sync?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/skill-sync) | 把多端Agent skills整理成一个可信来源 | [canonical](https://github.com/LearnPrompt/skill-sync) |
+| 🏮 [**阿福 afu**](#afu-llm-todo) | [![](https://img.shields.io/github/stars/LearnPrompt/afu-llm-todo?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/afu-llm-todo) | Obsidian收件箱管家，Inbox到Wiki到待办到周历一条线 | [canonical](https://github.com/LearnPrompt/afu-llm-todo) |
 | 🧭 [**Skill 瘦身**](#skill-slimming) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | 把Agent能力整理成全局、项目和按需触发 | [collection-native](./skills/ops/skill-slimming/SKILL.md) |
 | 🗂️ [**文件整理 carl-file-organizer**](#carl-file-organizer) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | 先看后动的文件整理与磁盘盘点，只读扫出方案，三色分级，网页上点头才动 | [collection-native](./skills/ops/carl-file-organizer/SKILL.md) |
 | ⌨️ [**4:3 窗口快捷键 Window43**](#window43) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | macOS 小工具，一个快捷键把窗口摆回录屏位置和大小，默认4:3，换屏幕自动适配 | [collection-native](./skills/ops/window43/SKILL.md) |
 | 🎬 [**Chrome 录屏比例模式**](#chrome-recording-mode) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | Chrome 扩展：无地址栏独立录屏窗，支持 4:3/16:9/9:16 等 6 种比例并点选隐藏侧栏 | [collection-native](./skills/media/chrome-recording-mode/SKILL.md) |
 | 📝 [**公众号本地排版 wechat-layout**](#wechat-layout) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | Markdown/飞书转离线公众号富文本页，一键复制，含长图滚动、外链防检测与素材分包 | [collection-native](./skills/content/wechat-layout/SKILL.md) |
-| 🏮 [**阿福 afu**](#afu-llm-todo) | [![](https://img.shields.io/github/stars/LearnPrompt/afu-llm-todo?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/afu-llm-todo) | Obsidian收件箱管家，Inbox到Wiki到待办到周历一条线 | [canonical](https://github.com/LearnPrompt/afu-llm-todo) |
+| 📥 [**微信公众号视频下载**](#wechat-article-video-download) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | 给一个公众号文章链接，按正文序号抓出视频并验证文件 | [collection-native](./skills/media/wechat-article-video-download/SKILL.md) |
+| 🤝 [**搭子 dazi**](#partner-skill) | [![](https://img.shields.io/github/stars/LearnPrompt/partner-skill?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/partner-skill) | 让Claude和Codex结对开发，分工、互查、合并一条线 | [canonical](https://github.com/LearnPrompt/partner-skill) |
+| 🔪 [**庖丁 paoding**](#paoding) | [![](https://img.shields.io/github/stars/LearnPrompt/paoding-skill?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/paoding-skill) | 零API拆解任何博主的爆款打法，蒸馏成可安装的内容教练 | [canonical](https://github.com/LearnPrompt/paoding-skill) |
+| 📚 [**carl-weread**](#carl-weread) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-weread?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-weread) | 微信读书行动型阅读教练，按当前问题推荐今天读的一小节 | [canonical](https://github.com/LearnPrompt/carl-weread) |
+| ✍️ [**x-article-publisher**](#x-article-publisher) | [![](https://img.shields.io/github/stars/LearnPrompt/x-article-publisher-skill?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/x-article-publisher-skill) | 把飞书或本地Markdown文章发布到X Articles草稿 | [canonical](https://github.com/LearnPrompt/x-article-publisher-skill) |
 | 📜 [**蔡伦 cailun**](#cailun) | [![](https://img.shields.io/github/stars/LearnPrompt/cailun-skill?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/cailun-skill) | 把对话里聊出来的结论，3秒造成一页能传阅的单文件纸 | [canonical](https://github.com/LearnPrompt/cailun-skill) |
 | ⛰️ [**愚公 yugong**](#loop-engineering) | [![](https://img.shields.io/github/stars/LearnPrompt/loop-engineering?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/loop-engineering) | Loop工程方法论，把模糊目标改造成带验证门的自动循环 | [canonical](https://github.com/LearnPrompt/loop-engineering) |
-| 🎨 [**Irasutoya配图**](#carl-irasutoya-illustrations) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-irasutoya-illustrations?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-irasutoya-illustrations) | 给中文文章配会吐槽的Irasutoya反应人物正文配图 | [canonical](https://github.com/LearnPrompt/carl-irasutoya-illustrations) |
-
 ---
 
 ## 📦 安装方式
@@ -140,6 +137,39 @@ AI News Radar是一个24小时AI/科技信息雷达。它把RSS、OPML、GitHub 
 <table>
 <tr><td>
 
+<a id="humanize-ppt"></a>
+
+### 🎯 humanize-ppt
+
+> *"PPT不是资料容器，是观众状态改变器。"*
+
+很多AI工具都能生成PPT，但它们经常只是把资料塞进页面里。页数不少，信息不少，听众却不知道为什么要继续听。
+
+Humanize PPT做的是更前面的那一步：先把原始资料整理成一条人愿意听下去的演示路径。它会先处理听众、场景、状态转移、叙事张力、页级意图，再把结构交给下游工具生成页面。
+
+**适合**
+
+- 已经有一堆资料，但PPT主线很散
+- 想把文章、报告、产品介绍改成演讲型deck
+- 做AI生成PPT前，先把观众路径和页面意图定住
+
+**不适合**
+
+- 只想一键生成漂亮模板
+- 只需要改字体、配色、版式
+- 原始资料还完全没有方向
+
+[![Repo](https://img.shields.io/badge/GitHub-humanize--ppt-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/humanize-ppt)
+[![Install](https://img.shields.io/badge/Install-raw_SKILL.md-10B981?style=flat-square)](https://raw.githubusercontent.com/LearnPrompt/humanize-ppt/main/SKILL.md)
+
+→ [canonical repo](https://github.com/LearnPrompt/humanize-ppt) · [raw SKILL.md](https://raw.githubusercontent.com/LearnPrompt/humanize-ppt/main/SKILL.md)
+
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+
 <a id="luban"></a>
 
 ### 🪚 鲁班 luban
@@ -168,39 +198,6 @@ npx skills add LearnPrompt/luban-skill -g
 [![Install](https://img.shields.io/badge/Install-npx-10B981?style=flat-square)](https://github.com/LearnPrompt/luban-skill)
 
 → [canonical repo](https://github.com/LearnPrompt/luban-skill) · [SKILL.md](https://github.com/LearnPrompt/luban-skill/blob/master/skills/luban/SKILL.md)
-
-</td></tr>
-</table>
-
-<table>
-<tr><td>
-
-<a id="humanize-ppt"></a>
-
-### 🎯 humanize-ppt
-
-> *"PPT不是资料容器，是观众状态改变器。"*
-
-很多AI工具都能生成PPT，但它们经常只是把资料塞进页面里。页数不少，信息不少，听众却不知道为什么要继续听。
-
-Humanize PPT做的是更前面的那一步：先把原始资料整理成一条人愿意听下去的演示路径。它会先处理听众、场景、状态转移、叙事张力、页级意图，再把结构交给下游工具生成页面。
-
-**适合**
-
-- 已经有一堆资料，但PPT主线很散
-- 想把文章、报告、产品介绍改成演讲型deck
-- 做AI生成PPT前，先把观众路径和页面意图定住
-
-**不适合**
-
-- 只想一键生成漂亮模板
-- 只需要改字体、配色、版式
-- 原始资料还完全没有方向
-
-[![Repo](https://img.shields.io/badge/GitHub-humanize--ppt-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/humanize-ppt)
-[![Install](https://img.shields.io/badge/Install-raw_SKILL.md-10B981?style=flat-square)](https://raw.githubusercontent.com/LearnPrompt/humanize-ppt/main/SKILL.md)
-
-→ [canonical repo](https://github.com/LearnPrompt/humanize-ppt) · [raw SKILL.md](https://raw.githubusercontent.com/LearnPrompt/humanize-ppt/main/SKILL.md)
 
 </td></tr>
 </table>
@@ -283,208 +280,34 @@ Skillrush Town，淘金小镇，用来追踪ClawHub Top100下载快照和潜力A
 <table>
 <tr><td>
 
-<a id="carl-weread"></a>
+<a id="afu-llm-todo"></a>
 
-### 📚 carl-weread
+### 🏮 阿福 afu
 
-> *"把微信读书从「读了多少」改成「今天哪个问题可以被读懂一点」。"*
+> *"收件箱不是仓库，是门口；东西进来以后要知道往哪里走。"*
 
-carl-weread是一个微信读书行动型阅读教练。它根据你当前卡住的问题，交叉书架、笔记和章节，推荐一本书里今天读的一小节，并把阅读收束成一张读后行动卡，Markdown回流，周阅读行动复盘。
-
-它解决的不是「读什么书」，而是「今天读哪一小节、读完做什么」。
+阿福是Obsidian收件箱管家，把临时资料整理成Wiki、待办卡和周历，并保留处理日志与恢复路径。它强调本地运行、可追溯状态和不误删源笔记。
 
 **适合**
 
-- 微信读书里囤了很多书，但阅读和手头问题脱节
-- 想让每次阅读都落成一个可执行动作
-- 希望Agent帮你做书架、笔记、章节的交叉推荐
+- Obsidian收件箱长期堆积，资料与待办混在一起
+- 想把Inbox稳定流转到Wiki和周计划
+- 需要本地LLM和可回滚处理记录
 
 **不适合**
 
-- 只想要一串书单推荐
-- 不用微信读书
-- 不想登录微信读书API
+- 不使用Obsidian
+- 想直接永久删除原始笔记
+- 只需要一次性的文件分类
 
 ```bash
-npx skills add LearnPrompt/carl-weread -g
+npx skills add LearnPrompt/afu-llm-todo -g
 ```
 
-[![Repo](https://img.shields.io/badge/GitHub-carl--weread-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/carl-weread)
-[![Install](https://img.shields.io/badge/Install-skill_folder-10B981?style=flat-square)](https://github.com/LearnPrompt/carl-weread)
+[![Repo](https://img.shields.io/badge/GitHub-afu--llm--todo-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/afu-llm-todo)
+[![Install](https://img.shields.io/badge/Install-npx-10B981?style=flat-square)](https://github.com/LearnPrompt/afu-llm-todo)
 
-→ [canonical repo](https://github.com/LearnPrompt/carl-weread) · [SKILL.md](https://github.com/LearnPrompt/carl-weread/blob/main/SKILL.md)
-
-</td></tr>
-</table>
-
-<table>
-<tr><td>
-
-<a id="paoding"></a>
-
-### 🔪 庖丁 paoding
-
-> *"不是模仿一篇爆文，而是拆出这个创作者稳定重复的刀法。"*
-
-庖丁在不依赖平台API的前提下，读取公开内容样本，拆解选题、标题、结构、语气和转化机制，再把规律蒸馏成可安装、可盲评的内容教练。
-
-**适合**
-
-- 想系统拆解小红书、公众号、抖音等创作者
-- 需要从多篇样本提取稳定方法，而不是抄一篇
-- 想把拆解结果继续做成内容Skill
-
-**不适合**
-
-- 只提供一条无法访问的内容链接
-- 想批量抓取私人或受限数据
-- 只需要普通文章摘要
-
-```bash
-npx skills add LearnPrompt/paoding-skill -g
-```
-
-[![Repo](https://img.shields.io/badge/GitHub-paoding--skill-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/paoding-skill)
-[![Install](https://img.shields.io/badge/Install-npx-10B981?style=flat-square)](https://github.com/LearnPrompt/paoding-skill)
-
-→ [canonical repo](https://github.com/LearnPrompt/paoding-skill) · [SKILL.md](https://github.com/LearnPrompt/paoding-skill/blob/master/skills/paoding/SKILL.md)
-
-</td></tr>
-</table>
-
-<table>
-<tr><td>
-
-<a id="partner-skill"></a>
-
-### 🤝 搭子 dazi
-
-> *"我的 Claude Code 和 Codex 天下第一好。"*
-
-搭子让Claude Code和Codex围绕同一份目标事实源协作：一边负责高价值规划、交互判断和复核，另一边负责主要实现、命令验证和持续推进，并保留可继续执行的交接与验收记录。
-
-**适合**
-
-- 需要Claude与Codex分工完成成规模开发
-- 希望规划、实现和Review由不同视角完成
-- 长任务需要Goal、PR和Verification闭环
-
-**不适合**
-
-- 一次性的小改动或普通问答
-- 只有一个Agent可用
-- 不准备验证子任务的真实输出
-
-```bash
-npx skills add LearnPrompt/partner-skill --skill partner-skill -g
-```
-
-[![Repo](https://img.shields.io/badge/GitHub-partner--skill-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/partner-skill)
-[![Install](https://img.shields.io/badge/Install-skill_folder-10B981?style=flat-square)](https://github.com/LearnPrompt/partner-skill)
-
-→ [canonical repo](https://github.com/LearnPrompt/partner-skill) · [SKILL.md](https://github.com/LearnPrompt/partner-skill/blob/main/SKILL.md)
-
-</td></tr>
-</table>
-
-<table>
-<tr><td>
-
-<a id="x-article-publisher"></a>
-
-### ✍️ x-article-publisher
-
-> *"文章写完，不该卡在复制、粘贴、丢格式这一步。"*
-
-X Article Publisher负责把飞书或本地Markdown文章发布到X Articles草稿里，尽量保留富文本结构、封面图和媒体位置。
-
-它解决的是发布链路里最烦人的那段：内容已经写完了，但平台编辑器不听话。
-
-**适合**
-
-- 飞书或Markdown文章已经定稿，要发到X Articles
-- 文章里有封面、图片、视频、分割线等结构
-- 希望Agent帮你把发布动作跑完，而不是只给一段文本
-
-**不适合**
-
-- 没有X Premium/Articles权限
-- 还没登录X或不想使用浏览器自动化
-- 只是发一条普通短推
-
-[![Repo](https://img.shields.io/badge/GitHub-x--article--publisher-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/x-article-publisher-skill)
-[![Install](https://img.shields.io/badge/Install-raw_SKILL.md-10B981?style=flat-square)](https://raw.githubusercontent.com/LearnPrompt/x-article-publisher-skill/main/skills/x-article-publisher/SKILL.md)
-
-→ [canonical repo](https://github.com/LearnPrompt/x-article-publisher-skill) · [raw SKILL.md](https://raw.githubusercontent.com/LearnPrompt/x-article-publisher-skill/main/skills/x-article-publisher/SKILL.md)
-
-</td></tr>
-</table>
-
-<table>
-<tr><td>
-
-<a id="wechat-article-video-download"></a>
-
-### 📥 微信公众号视频下载
-
-> *"给我文章链接和第几个视频，剩下的别让我开开发者工具。"*
-
-这个 Skill 把一次真实跑通的公众号视频抓取流程收了起来：打开公开文章，从正文里的 `<video>` 元素按顺序找到目标，只在内存里使用带时效签名的 MP4 地址，然后原子下载到本地。下载完会检查 MP4 容器、计算 SHA-256；机器装了 `ffprobe` 时，还会返回时长、分辨率和音视频编码。
-
-它不会把临时直链写进最终回复或仓库，也不会为了“抓到”去导入 Cookie、登录账号、注入证书或绕过 DRM。公开文章里自然暴露的正文视频能抓就抓，视频号卡片、直播、登录限制或加密格式则明确停下。
-
-**适合**
-
-- 已经有公开微信公众号文章链接，想保存正文中的第一个或第 N 个视频
-- 不想手动打开 DevTools，在 Network 面板里翻临时 URL
-- 下载后需要确认文件大小、哈希、时长、分辨率和编码
-
-**不适合**
-
-- 视频号直播、短视频卡片、登录后才可见或已经失效的内容
-- 想绕过 DRM、验证码、付费墙或其他访问控制
-- 没有保存或使用该视频的权利
-
-```bash
-npx skills add LearnPrompt/carl-skills --skill wechat-article-video-download -g
-```
-
-[![Repo](https://img.shields.io/badge/GitHub-carl--skills-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/carl-skills)
-[![Install](https://img.shields.io/badge/Install-skill_folder-10B981?style=flat-square)](./skills/media/wechat-article-video-download/SKILL.md)
-
-→ [SKILL.md](./skills/media/wechat-article-video-download/SKILL.md) · [真实 Showcase：15 秒、720p、H.264 + AAC](./skills/media/wechat-article-video-download/showcase/wechat-first-video-wxv_4658090779037515777.mp4)
-
-</td></tr>
-</table>
-
-<table>
-<tr><td>
-
-<a id="skill-sync"></a>
-
-### 🔁 skill-sync
-
-> *"Skill多了以后，最大的问题不是没有工具，是到处都有一份。"*
-
-Skill Sync用来审计Codex、Claude、OpenClaw、OpenCode、本地workspace和共享目录里的skills，把重复、冲突、过期安装整理成一个可信来源。
-
-它适合在你已经装了一堆skill之后，用来做一次大扫除。
-
-**适合**
-
-- 多个Agent环境里都有skills，已经分不清谁是最新
-- 想把本地skills整理成统一源头
-- 迁移或公开前，需要先做一次清点和去重
-
-**不适合**
-
-- 你只有一两个skill
-- 只是临时安装，不准备长期维护
-
-[![Repo](https://img.shields.io/badge/GitHub-skill--sync-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/skill-sync)
-[![Install](https://img.shields.io/badge/Install-raw_SKILL.md-10B981?style=flat-square)](https://raw.githubusercontent.com/LearnPrompt/skill-sync/main/SKILL.md)
-
-→ [canonical repo](https://github.com/LearnPrompt/skill-sync) · [raw SKILL.md](https://raw.githubusercontent.com/LearnPrompt/skill-sync/main/SKILL.md)
+→ [canonical repo](https://github.com/LearnPrompt/afu-llm-todo) · [SKILL.md](https://github.com/LearnPrompt/afu-llm-todo/blob/main/SKILL.md)
 
 </td></tr>
 </table>
@@ -686,34 +509,176 @@ npx skills add LearnPrompt/carl-skills --skill wechat-layout -g
 <table>
 <tr><td>
 
-<a id="afu-llm-todo"></a>
+<a id="wechat-article-video-download"></a>
 
-### 🏮 阿福 afu
+### 📥 微信公众号视频下载
 
-> *"收件箱不是仓库，是门口；东西进来以后要知道往哪里走。"*
+> *"给我文章链接和第几个视频，剩下的别让我开开发者工具。"*
 
-阿福是Obsidian收件箱管家，把临时资料整理成Wiki、待办卡和周历，并保留处理日志与恢复路径。它强调本地运行、可追溯状态和不误删源笔记。
+这个 Skill 把一次真实跑通的公众号视频抓取流程收了起来：打开公开文章，从正文里的 `<video>` 元素按顺序找到目标，只在内存里使用带时效签名的 MP4 地址，然后原子下载到本地。下载完会检查 MP4 容器、计算 SHA-256；机器装了 `ffprobe` 时，还会返回时长、分辨率和音视频编码。
+
+它不会把临时直链写进最终回复或仓库，也不会为了“抓到”去导入 Cookie、登录账号、注入证书或绕过 DRM。公开文章里自然暴露的正文视频能抓就抓，视频号卡片、直播、登录限制或加密格式则明确停下。
 
 **适合**
 
-- Obsidian收件箱长期堆积，资料与待办混在一起
-- 想把Inbox稳定流转到Wiki和周计划
-- 需要本地LLM和可回滚处理记录
+- 已经有公开微信公众号文章链接，想保存正文中的第一个或第 N 个视频
+- 不想手动打开 DevTools，在 Network 面板里翻临时 URL
+- 下载后需要确认文件大小、哈希、时长、分辨率和编码
 
 **不适合**
 
-- 不使用Obsidian
-- 想直接永久删除原始笔记
-- 只需要一次性的文件分类
+- 视频号直播、短视频卡片、登录后才可见或已经失效的内容
+- 想绕过 DRM、验证码、付费墙或其他访问控制
+- 没有保存或使用该视频的权利
 
 ```bash
-npx skills add LearnPrompt/afu-llm-todo -g
+npx skills add LearnPrompt/carl-skills --skill wechat-article-video-download -g
 ```
 
-[![Repo](https://img.shields.io/badge/GitHub-afu--llm--todo-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/afu-llm-todo)
-[![Install](https://img.shields.io/badge/Install-npx-10B981?style=flat-square)](https://github.com/LearnPrompt/afu-llm-todo)
+[![Repo](https://img.shields.io/badge/GitHub-carl--skills-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/carl-skills)
+[![Install](https://img.shields.io/badge/Install-skill_folder-10B981?style=flat-square)](./skills/media/wechat-article-video-download/SKILL.md)
 
-→ [canonical repo](https://github.com/LearnPrompt/afu-llm-todo) · [SKILL.md](https://github.com/LearnPrompt/afu-llm-todo/blob/main/SKILL.md)
+→ [SKILL.md](./skills/media/wechat-article-video-download/SKILL.md) · [真实 Showcase：15 秒、720p、H.264 + AAC](./skills/media/wechat-article-video-download/showcase/wechat-first-video-wxv_4658090779037515777.mp4)
+
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+
+<a id="partner-skill"></a>
+
+### 🤝 搭子 dazi
+
+> *"我的 Claude Code 和 Codex 天下第一好。"*
+
+搭子让Claude Code和Codex围绕同一份目标事实源协作：一边负责高价值规划、交互判断和复核，另一边负责主要实现、命令验证和持续推进，并保留可继续执行的交接与验收记录。
+
+**适合**
+
+- 需要Claude与Codex分工完成成规模开发
+- 希望规划、实现和Review由不同视角完成
+- 长任务需要Goal、PR和Verification闭环
+
+**不适合**
+
+- 一次性的小改动或普通问答
+- 只有一个Agent可用
+- 不准备验证子任务的真实输出
+
+```bash
+npx skills add LearnPrompt/partner-skill --skill partner-skill -g
+```
+
+[![Repo](https://img.shields.io/badge/GitHub-partner--skill-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/partner-skill)
+[![Install](https://img.shields.io/badge/Install-skill_folder-10B981?style=flat-square)](https://github.com/LearnPrompt/partner-skill)
+
+→ [canonical repo](https://github.com/LearnPrompt/partner-skill) · [SKILL.md](https://github.com/LearnPrompt/partner-skill/blob/main/SKILL.md)
+
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+
+<a id="paoding"></a>
+
+### 🔪 庖丁 paoding
+
+> *"不是模仿一篇爆文，而是拆出这个创作者稳定重复的刀法。"*
+
+庖丁在不依赖平台API的前提下，读取公开内容样本，拆解选题、标题、结构、语气和转化机制，再把规律蒸馏成可安装、可盲评的内容教练。
+
+**适合**
+
+- 想系统拆解小红书、公众号、抖音等创作者
+- 需要从多篇样本提取稳定方法，而不是抄一篇
+- 想把拆解结果继续做成内容Skill
+
+**不适合**
+
+- 只提供一条无法访问的内容链接
+- 想批量抓取私人或受限数据
+- 只需要普通文章摘要
+
+```bash
+npx skills add LearnPrompt/paoding-skill -g
+```
+
+[![Repo](https://img.shields.io/badge/GitHub-paoding--skill-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/paoding-skill)
+[![Install](https://img.shields.io/badge/Install-npx-10B981?style=flat-square)](https://github.com/LearnPrompt/paoding-skill)
+
+→ [canonical repo](https://github.com/LearnPrompt/paoding-skill) · [SKILL.md](https://github.com/LearnPrompt/paoding-skill/blob/master/skills/paoding/SKILL.md)
+
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+
+<a id="carl-weread"></a>
+
+### 📚 carl-weread
+
+> *"把微信读书从「读了多少」改成「今天哪个问题可以被读懂一点」。"*
+
+carl-weread是一个微信读书行动型阅读教练。它根据你当前卡住的问题，交叉书架、笔记和章节，推荐一本书里今天读的一小节，并把阅读收束成一张读后行动卡，Markdown回流，周阅读行动复盘。
+
+它解决的不是「读什么书」，而是「今天读哪一小节、读完做什么」。
+
+**适合**
+
+- 微信读书里囤了很多书，但阅读和手头问题脱节
+- 想让每次阅读都落成一个可执行动作
+- 希望Agent帮你做书架、笔记、章节的交叉推荐
+
+**不适合**
+
+- 只想要一串书单推荐
+- 不用微信读书
+- 不想登录微信读书API
+
+```bash
+npx skills add LearnPrompt/carl-weread -g
+```
+
+[![Repo](https://img.shields.io/badge/GitHub-carl--weread-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/carl-weread)
+[![Install](https://img.shields.io/badge/Install-skill_folder-10B981?style=flat-square)](https://github.com/LearnPrompt/carl-weread)
+
+→ [canonical repo](https://github.com/LearnPrompt/carl-weread) · [SKILL.md](https://github.com/LearnPrompt/carl-weread/blob/main/SKILL.md)
+
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+
+<a id="x-article-publisher"></a>
+
+### ✍️ x-article-publisher
+
+> *"文章写完，不该卡在复制、粘贴、丢格式这一步。"*
+
+X Article Publisher负责把飞书或本地Markdown文章发布到X Articles草稿里，尽量保留富文本结构、封面图和媒体位置。
+
+它解决的是发布链路里最烦人的那段：内容已经写完了，但平台编辑器不听话。
+
+**适合**
+
+- 飞书或Markdown文章已经定稿，要发到X Articles
+- 文章里有封面、图片、视频、分割线等结构
+- 希望Agent帮你把发布动作跑完，而不是只给一段文本
+
+**不适合**
+
+- 没有X Premium/Articles权限
+- 还没登录X或不想使用浏览器自动化
+- 只是发一条普通短推
+
+[![Repo](https://img.shields.io/badge/GitHub-x--article--publisher-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/x-article-publisher-skill)
+[![Install](https://img.shields.io/badge/Install-raw_SKILL.md-10B981?style=flat-square)](https://raw.githubusercontent.com/LearnPrompt/x-article-publisher-skill/main/skills/x-article-publisher/SKILL.md)
+
+→ [canonical repo](https://github.com/LearnPrompt/x-article-publisher-skill) · [raw SKILL.md](https://raw.githubusercontent.com/LearnPrompt/x-article-publisher-skill/main/skills/x-article-publisher/SKILL.md)
 
 </td></tr>
 </table>
@@ -787,42 +752,6 @@ npx skills add LearnPrompt/loop-engineering --skill loop-engineering -g
 
 </td></tr>
 </table>
-
-<table>
-<tr><td>
-
-<a id="carl-irasutoya-illustrations"></a>
-
-### 🎨 Irasutoya 配图
-
-> *"不是给每一段配图，而是给文章里最值钱的判断配一个会吐槽的人。"*
-
-Irasutoya配图从中文文章中挑出值得视觉化的判断，设计白底、圆润、有梗图感的反应人物和生图提示词，并通过角色DNA保持跨图一致。
-
-**适合**
-
-- 公众号、博客、Notion文章需要正文配图
-- 想用人物反应强化观点和节奏
-- 同一角色需要跨多张图保持一致
-
-**不适合**
-
-- 需要复刻Irasutoya原作素材
-- 只想生成装饰性背景图
-- 不提供文章上下文和关键判断
-
-```bash
-npx skills add LearnPrompt/carl-irasutoya-illustrations -g
-```
-
-[![Repo](https://img.shields.io/badge/GitHub-carl--irasutoya--illustrations-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/carl-irasutoya-illustrations)
-[![Install](https://img.shields.io/badge/Install-npx-10B981?style=flat-square)](https://github.com/LearnPrompt/carl-irasutoya-illustrations)
-
-→ [canonical repo](https://github.com/LearnPrompt/carl-irasutoya-illustrations) · [SKILL.md](https://github.com/LearnPrompt/carl-irasutoya-illustrations/blob/main/SKILL.md)
-
-</td></tr>
-</table>
-
 ---
 
 ## 🗂 Registry
@@ -835,7 +764,7 @@ npx skills add LearnPrompt/carl-irasutoya-illustrations -g
 - 应该用`raw_skill_url`还是完整`skill-folder`安装
 - 外部canonical skill当前索引到哪个`source_commit`
 - collection-native skill在本仓库的哪个`canonical_path`
-- 25个实际Skill如何通过`catalog_anchor`映射到上面的20个工作流卡片
+- 24个实际Skill如何通过`catalog_anchor`映射到上面的18个工作流卡片
 
 如果你只装一个skill，不需要关心registry。单文件Skill可以装raw `SKILL.md`；带脚本和资源的Skill要用目录感知安装器并通过`--skill`只选择目标项。
 
@@ -850,7 +779,7 @@ npx skills add LearnPrompt/carl-irasutoya-illustrations -g
 - [x] 将Humanize PPT安装入口改回canonical repo，避免collection mirror版本同步问题
 - [x] 将CC Harness Skills按suite统一分组
 - [x] 收录班门家族（鲁班/庖丁/搭子/蔡伦/愚公/阿福/Irasutoya配图）并为每项提供独立卡片
-- [x] 保证20个工作流目录、20张README卡片和25个Registry Skill自动对账
+- [x] 保证18个工作流目录、18张README卡片和24个Registry Skill自动对账
 - [x] 收录首个collection-native skill：Skill 瘦身
 - [ ] 给每个active skill补真实案例截图和更具体的使用入口
 
@@ -880,7 +809,7 @@ npx skills add LearnPrompt/carl-irasutoya-illustrations -g
 
 [鲁班·Skill打磨](https://github.com/LearnPrompt/luban-skill) · [庖丁·博主蒸馏](https://github.com/LearnPrompt/paoding-skill) · [蔡伦·对话造纸](https://github.com/LearnPrompt/cailun-skill) · [阿福·LLM Todo](https://github.com/LearnPrompt/afu-llm-todo) · [愚公·Loop工程](https://github.com/LearnPrompt/loop-engineering) · [搭子·结对开发](https://github.com/LearnPrompt/partner-skill) · [AI雷达·零API资讯](https://github.com/LearnPrompt/ai-news-radar)
 
-[淘金小镇·ClawHub日榜](https://github.com/LearnPrompt/skillrush-town) · [Skill 瘦身·能力治理](./skills/ops/skill-slimming/SKILL.md) · [Irasutoya·正文配图](https://github.com/LearnPrompt/carl-irasutoya-illustrations) · [Humanize PPT·演讲系统](https://github.com/LearnPrompt/humanize-ppt) · [CC Harness·六件套](https://github.com/LearnPrompt/cc-harness-skills) · [微信读书教练](https://github.com/LearnPrompt/carl-weread) · [X Article发布](https://github.com/LearnPrompt/x-article-publisher-skill)
+[淘金小镇·ClawHub日榜](https://github.com/LearnPrompt/skillrush-town) · [Skill 瘦身·能力治理](./skills/ops/skill-slimming/SKILL.md) · [Humanize PPT·演讲系统](https://github.com/LearnPrompt/humanize-ppt) · [CC Harness·六件套](https://github.com/LearnPrompt/cc-harness-skills) · [微信读书教练](https://github.com/LearnPrompt/carl-weread) · [X Article发布](https://github.com/LearnPrompt/x-article-publisher-skill)
 
 <sub>**[LearnPrompt](https://github.com/LearnPrompt) 出品** · 公众号「卡尔的AI沃茨」 · [X @aiwarts](https://x.com/aiwarts)</sub>
 

@@ -9,25 +9,23 @@
   "install_logic": "Carl Skills is the catalog. Each entry declares either a raw_skill_url or a folder-aware install_mode/install_command; collection-native skills are maintained directly under this repository's skills directory.",
   "catalog_order": [
     "ai-news-radar",
-    "luban",
     "humanize-ppt",
+    "luban",
     "cc-harness-skills",
     "skillrush-town",
-    "carl-weread",
-    "paoding",
-    "partner-skill",
-    "x-article-publisher",
-    "wechat-article-video-download",
-    "skill-sync",
+    "afu-llm-todo",
     "skill-slimming",
     "carl-file-organizer",
     "window43",
     "chrome-recording-mode",
     "wechat-layout",
-    "afu-llm-todo",
+    "wechat-article-video-download",
+    "partner-skill",
+    "paoding",
+    "carl-weread",
+    "x-article-publisher",
     "cailun",
-    "loop-engineering",
-    "carl-irasutoya-illustrations"
+    "loop-engineering"
   ],
   "skills": [
     {
@@ -120,20 +118,6 @@
       "install_command": "npx skills add LearnPrompt/carl-skills --skill wechat-article-video-download -g",
       "hermes_installable": false,
       "hermes_skip_reason": "完整运行时含下载脚本与真实 showcase，raw SKILL.md 装不全"
-    },
-    {
-      "id": "skill-sync",
-      "name": "Skill Sync",
-      "status": "active",
-      "category": "ops",
-      "catalog_anchor": "skill-sync",
-      "summary": "统一审计和迁移本地AI Agent skills，把多端skill安装整理成一个可信来源。",
-      "canonical_repo": "https://github.com/LearnPrompt/skill-sync",
-      "canonical_branch": "main",
-      "canonical_path": "SKILL.md",
-      "source_commit": "509beba4a0056983644d1038e8bfa7c0a8cb08d2",
-      "installable": true,
-      "raw_skill_url": "https://raw.githubusercontent.com/LearnPrompt/skill-sync/main/SKILL.md"
     },
     {
       "id": "skill-slimming",
@@ -409,7 +393,7 @@
     {
       "id": "carl-irasutoya-illustrations",
       "name": "Irasutoya 配图",
-      "status": "active",
+      "status": "hidden",
       "category": "content",
       "catalog_anchor": "carl-irasutoya-illustrations",
       "summary": "给中文文章生成Irasutoya反应人物正文配图方案与生图提示词:白底、圆润、有梗图感,角色DNA定稿、跨图不走形。",
@@ -418,17 +402,11 @@
       "canonical_path": "SKILL.md",
       "source_commit": "f69821e5772d2914cc786d45842ca347ba1b3b60",
       "installable": true,
-      "raw_skill_url": "https://raw.githubusercontent.com/LearnPrompt/carl-irasutoya-illustrations/main/SKILL.md"
+      "raw_skill_url": "https://raw.githubusercontent.com/LearnPrompt/carl-irasutoya-illustrations/main/SKILL.md",
+      "hidden_reason": "低于 10 Star，暂从首页目录隐藏，原公开仓库保持可访问"
     }
   ],
-  "related_projects": [
-    {
-      "id": "anythingweb",
-      "name": "AnythingWeb",
-      "repo": "https://github.com/LearnPrompt/AnythingWeb",
-      "summary": "OpenAI Agents SDK web multi-agent test cases. No SKILL.md found, so it is listed as a related project rather than an installable skill."
-    }
-  ],
+  "related_projects": [],
   "suites": [
     {
       "id": "cc-harness-skills",
