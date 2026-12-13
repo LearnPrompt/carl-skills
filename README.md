@@ -5,8 +5,8 @@
 #### 我自己真实跑通、反复用过的AI工作流，都收在这里
 
 [![License](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](./LICENSE)
-[![Workflows](https://img.shields.io/badge/Workflows-18-3B82F6?style=for-the-badge)](#-skills)
-[![Skills](https://img.shields.io/badge/Skills-23-10B981?style=for-the-badge)](./registry.json)
+[![Workflows](https://img.shields.io/badge/Workflows-20-3B82F6?style=for-the-badge)](#-skills)
+[![Skills](https://img.shields.io/badge/Skills-25-10B981?style=for-the-badge)](./registry.json)
 [![Registry](https://img.shields.io/badge/Registry-catalog--first-F59E0B?style=for-the-badge)](./registry.json)
 [![First Star](https://img.shields.io/badge/First_Star-Humanize_PPT-8B5CF6?style=for-the-badge)](https://github.com/LearnPrompt/humanize-ppt)
 
@@ -48,6 +48,8 @@
 | 🧭 [**Skill 瘦身**](#skill-slimming) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | 把Agent能力整理成全局、项目和按需触发 | [collection-native](./skills/ops/skill-slimming/SKILL.md) |
 | 🗂️ [**文件整理 carl-file-organizer**](#carl-file-organizer) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | 先看后动的文件整理与磁盘盘点，只读扫出方案，三色分级，网页上点头才动 | [collection-native](./skills/ops/carl-file-organizer/SKILL.md) |
 | ⌨️ [**4:3 窗口快捷键 Window43**](#window43) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | macOS 小工具，一个快捷键把窗口摆回录屏位置和大小，默认4:3，换屏幕自动适配 | [collection-native](./skills/ops/window43/SKILL.md) |
+| 🎬 [**Chrome 录屏比例模式**](#chrome-recording-mode) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | Chrome 扩展：无地址栏独立录屏窗，支持 4:3/16:9/9:16 等 6 种比例并点选隐藏侧栏 | [collection-native](./skills/media/chrome-recording-mode/SKILL.md) |
+| 📝 [**公众号本地排版 wechat-layout**](#wechat-layout) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | Markdown/飞书转离线公众号富文本页，一键复制，含长图滚动、外链防检测与素材分包 | [collection-native](./skills/content/wechat-layout/SKILL.md) |
 | 🏮 [**阿福 afu**](#afu-llm-todo) | [![](https://img.shields.io/github/stars/LearnPrompt/afu-llm-todo?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/afu-llm-todo) | Obsidian收件箱管家，Inbox到Wiki到待办到周历一条线 | [canonical](https://github.com/LearnPrompt/afu-llm-todo) |
 | 📜 [**蔡伦 cailun**](#cailun) | [![](https://img.shields.io/github/stars/LearnPrompt/cailun-skill?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/cailun-skill) | 把对话里聊出来的结论，3秒造成一页能传阅的单文件纸 | [canonical](https://github.com/LearnPrompt/cailun-skill) |
 | ⛰️ [**愚公 yugong**](#loop-engineering) | [![](https://img.shields.io/github/stars/LearnPrompt/loop-engineering?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/loop-engineering) | Loop工程方法论，把模糊目标改造成带验证门的自动循环 | [canonical](https://github.com/LearnPrompt/loop-engineering) |
@@ -67,7 +69,7 @@ npx skills add LearnPrompt/carl-skills --skill skill-slimming -g
 
 这条命令会读取仓库目录来发现Skill，但只把`skill-slimming`这一个完整目录安装到Agent，不会把Carl Skills里的其他Skill一起启用。
 
-Skill 瘦身包含本地复审网页、状态服务和参考合同，不能只下载raw `SKILL.md`。因此它暂不支持Hermes的单文件raw安装；否则能看到提示词，却缺少实际运行层。文件整理和微信公众号视频下载也是同一套装法，把`--skill`分别换成`carl-file-organizer`或`wechat-article-video-download`即可。
+Skill 瘦身包含本地复审网页、状态服务和参考合同，不能只下载raw `SKILL.md`。因此它暂不支持Hermes的单文件raw安装；否则能看到提示词，却缺少实际运行层。文件整理、微信公众号视频下载、Window43、Chrome 录屏比例模式和公众号本地排版也是同一套装法，把`--skill`换成对应名称即可。
 
 ### 装这个目录里的全部可安装skill
 
@@ -612,6 +614,78 @@ npx skills add LearnPrompt/carl-skills --skill window43 -g
 <table>
 <tr><td>
 
+<a id="chrome-recording-mode"></a>
+
+### 🎬 Chrome 录屏比例模式
+
+> *"录网页教程时，最碍眼的就是标签栏、地址栏、书签栏和两边删不掉的侧边栏。"*
+
+一个纯本地运行的 Chrome Manifest V3 扩展。按一下 `⌘⇧Y`（Windows 按 `Ctrl+Shift+Y`），把当前网页切进没有标签栏、地址栏和书签栏的独立窗口，并按当前显示器的可用空间放到最大，精准校准**网页可视区**为 `4:3`、`3:4`、`16:9`、`9:16`、`1:1` 或 `3:2`。
+
+还自带「点选隐藏区域」：鼠标移到网页左右侧栏，红框套中后点一下就能临时藏起来，退出录屏模式后标签页和页面样式自动还原，不改网站文件、不上传数据。和上面的 Window43 配合用，网页录屏和桌面软件录屏都能干干净净。
+
+**适合**
+
+- 用 Screen Studio、ScreenSage Pro 或系统区域录屏录网页演示，想严格对齐 4:3 / 16:9 / 9:16 比例
+- 想一键去掉地址栏、书签栏和网页左右侧栏，但不想手动改 CSS
+
+**不适合**
+
+- 期待扩展自己完成录屏和导出视频（它只负责准备干净的录屏窗口）
+- Chrome 内部页面或跨域 iframe 里的局部隐藏
+
+```bash
+npx skills add LearnPrompt/carl-skills --skill chrome-recording-mode -g
+```
+
+或者直接克隆仓库后，在 Chrome 打开 `chrome://extensions` 开启开发者模式，加载 [`skills/media/chrome-recording-mode/extension`](./skills/media/chrome-recording-mode/extension/) 目录即可。
+
+[![Repo](https://img.shields.io/badge/GitHub-carl--skills-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/carl-skills)
+[![Install](https://img.shields.io/badge/Install-skill_folder-10B981?style=flat-square)](./skills/media/chrome-recording-mode/SKILL.md)
+
+→ [SKILL.md](./skills/media/chrome-recording-mode/SKILL.md) · [README](./skills/media/chrome-recording-mode/README.md) · [Chrome 扩展目录](./skills/media/chrome-recording-mode/extension/)
+
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+
+<a id="wechat-layout"></a>
+
+### 📝 公众号本地排版 wechat-layout
+
+> *"排一篇图文，不该逼着你买会员、配图床，或者被外链和长图折腾半小时。"*
+
+把本地 Markdown 或飞书导出的文章，渲染成一份离线可打开、可一键复制到微信公众号编辑器的本地预览页。不依赖付费排版工具、不配图床、不自动上传草稿或发文，所有文件全留在自己电脑上。
+
+内置了日常高频踩坑的处理：纯黑 16px 双倍行高正文、统一黑底白字标题标签、保留全部换行的提示词滚动卡、保留原图比例的竖屏长图滚动卡、语音录入多余空格清理、外部链接自动转「点」防检测；遇到超过 10 MB 的多图文章时自动切换图片占位模式，并按正文顺序编号整理好待手动上传的图片和音视频素材。支持通过 `--author` 自由配置自己的文末署名。
+
+**适合**
+
+- 习惯在本地 Markdown 或飞书里写长文，想一键排成干净版式粘进公众号
+- 文章里经常带长提示词、竖屏长图、多列对比图和外链，想省掉反复手工调整
+
+**不适合**
+
+- 需要自动调用公众号接口上传图片、保存草稿或定时群发
+- 依赖花哨动画模板和第三方图床托管
+
+```bash
+npx skills add LearnPrompt/carl-skills --skill wechat-layout -g
+```
+
+[![Repo](https://img.shields.io/badge/GitHub-carl--skills-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/carl-skills)
+[![Install](https://img.shields.io/badge/Install-skill_folder-10B981?style=flat-square)](./skills/content/wechat-layout/SKILL.md)
+
+→ [SKILL.md](./skills/content/wechat-layout/SKILL.md) · [渲染脚本](./skills/content/wechat-layout/scripts/render.py) · [skill 目录](./skills/content/wechat-layout/)
+
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+
 <a id="afu-llm-todo"></a>
 
 ### 🏮 阿福 afu
@@ -761,7 +835,7 @@ npx skills add LearnPrompt/carl-irasutoya-illustrations -g
 - 应该用`raw_skill_url`还是完整`skill-folder`安装
 - 外部canonical skill当前索引到哪个`source_commit`
 - collection-native skill在本仓库的哪个`canonical_path`
-- 22个实际Skill如何通过`catalog_anchor`映射到上面的17个工作流卡片
+- 25个实际Skill如何通过`catalog_anchor`映射到上面的20个工作流卡片
 
 如果你只装一个skill，不需要关心registry。单文件Skill可以装raw `SKILL.md`；带脚本和资源的Skill要用目录感知安装器并通过`--skill`只选择目标项。
 
@@ -776,7 +850,7 @@ npx skills add LearnPrompt/carl-irasutoya-illustrations -g
 - [x] 将Humanize PPT安装入口改回canonical repo，避免collection mirror版本同步问题
 - [x] 将CC Harness Skills按suite统一分组
 - [x] 收录班门家族（鲁班/庖丁/搭子/蔡伦/愚公/阿福/Irasutoya配图）并为每项提供独立卡片
-- [x] 保证17个工作流目录、17张README卡片和22个Registry Skill自动对账
+- [x] 保证20个工作流目录、20张README卡片和25个Registry Skill自动对账
 - [x] 收录首个collection-native skill：Skill 瘦身
 - [ ] 给每个active skill补真实案例截图和更具体的使用入口
 

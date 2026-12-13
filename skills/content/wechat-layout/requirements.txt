@@ -1,0 +1,4 @@
+Markdown>=3.5,<4
+beautifulsoup4>=4.12,<5
+PyYAML>=6,<7
+Pillow>=10,<13

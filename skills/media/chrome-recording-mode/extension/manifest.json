@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Chrome 录屏比例模式",
+  "description": "把当前网页放进无地址栏的录屏窗口，支持 4:3、3:4、16:9、9:16、1:1 和 3:2。",
+  "version": "0.3.0",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "切换录屏比例模式" },
+  "commands": {
+    "toggle-recording-mode": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "进入或退出录屏比例模式"
+    },
+    "toggle-controls": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+U",
+        "mac": "Command+Shift+U"
+      },
+      "description": "显示或隐藏录屏模式控制条"
+    }
+  }
+}

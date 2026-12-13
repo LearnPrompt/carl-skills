@@ -1,0 +1,68 @@
+/* 公众号干净排版样式：纯黑正文、黑底白字统一标题、可滚动提示词卡、多列图与竖屏长图卡。 */
+.note-to-mp {
+  font-family: "PingFang SC", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+  font-size:16px; font-weight:400; color:#000; background:#fff;
+  line-height:2; letter-spacing:0; padding:0; margin:0; text-align:justify;
+  text-indent:0; word-break:break-word; box-sizing:border-box;
+}
+.note-to-mp p {font-size:16px;line-height:2;margin:16px 8px;padding:0;color:#000;letter-spacing:0;text-align:justify;text-align-last:left;text-indent:0;}
+.note-to-mp > :first-child {margin-top:0;}
+.note-to-mp > p:first-child {margin:0 8px 16px;line-height:1em;}
+.note-to-mp strong {font-weight:700;color:inherit;}
+.note-to-mp em {font-style:italic;color:inherit;}
+.note-to-mp del,.note-to-mp s {text-decoration:line-through;}
+.note-to-mp a {color:#000;text-decoration:underline;}
+.note-to-mp img {display:block;max-width:100%;height:auto;margin:0 auto 18px;border:0;border-radius:0;padding:0;box-shadow:none;box-sizing:border-box;}
+.note-to-mp figure {margin:0 0 18px;padding:0;}
+.note-to-mp figcaption {font-size:13px;color:#000;line-height:1.6;text-align:center;margin:8px 0 16px;}
+/* 多级标题统一为同一字号与黑底白字标签，降低层级阅读负担。 */
+.note-to-mp h1,.note-to-mp h2,.note-to-mp h3,.note-to-mp h4,.note-to-mp h5,.note-to-mp h6 {margin:28px 8px 16px;line-height:1.5;font-size:17px;color:#000;font-weight:600;padding:0;border:0;text-align:left;text-indent:0;}
+.note-to-mp .wl-heading-badge {display:inline-block;background:#000;color:#fff;padding:4px 12px;border-radius:4px;font-size:17px;line-height:1.5;font-weight:600;letter-spacing:0.5px;}
+.note-to-mp ul,.note-to-mp ol {margin:16px 8px;padding-left:1.7em;line-height:2;color:#000;}
+.note-to-mp li {margin:8px 0;padding:0;line-height:2;}
+.note-to-mp li p {margin:0;line-height:2;}
+.note-to-mp blockquote {margin:16px 8px;padding:4px 14px;background:#f7f5fa;border-left:3px solid #67548c;color:#000;}
+.note-to-mp blockquote p {margin:8px 0;color:inherit;text-align:left;}
+.note-to-mp hr {margin:24px 8px;border:0;border-top:1px solid #ddd;}
+.note-to-mp table {width:100%;border-collapse:collapse;margin:16px 0;font-size:14px;line-height:1.6;}
+.note-to-mp th,.note-to-mp td {border:1px solid #ddd;padding:8px;text-align:left;}
+.note-to-mp th {background:#f5f5f5;font-weight:600;}
+.note-to-mp pre {white-space:pre-wrap;overflow-wrap:break-word;}
+.note-to-mp code {font-size:0.9em;}
+/* 提示词滚动卡：内容区最多显示 10 个 30px 行盒，留白不计入高度。 */
+.note-to-mp .note-callout-abstract {display:block;width:calc(100% - 16px);max-width:none;container-type:inline-size;margin:8px 8px 32px;padding:0;border:0;border-radius:10px;background:transparent;box-shadow:none;box-sizing:border-box;}
+.note-to-mp .note-callout-abstract .note-callout-title-wrap {display:block;height:auto;min-height:44px;margin:0;padding:6px 12px;box-sizing:border-box;border:1.5px dashed rgba(140,120,220,.32);border-bottom:0;border-radius:10px 10px 0 0;background:rgba(140,120,220,.03);font-size:16px;line-height:32px;font-weight:500;color:#000;letter-spacing:0;text-align:left;}
+.note-to-mp .note-callout-abstract .note-callout-icon {display:none;}
+.note-to-mp .note-callout-abstract .note-callout-title {font-size:16px;font-weight:500;line-height:32px;color:#000;}
+.note-to-mp .note-callout-abstract .note-callout-body {padding:14px 16px 18px;border:1.5px dashed rgba(140,120,220,.32);border-radius:0 0 10px 10px;background:#fafafa;box-shadow:0 4px 16px rgba(140,140,160,.08);}
+.note-to-mp .note-callout-abstract .note-callout-content {display:block;max-height:300px;overflow-y:auto;margin:0;padding:0;box-sizing:content-box;font-size:15px;line-height:30px;letter-spacing:0;color:#000;text-align:left;}
+.note-to-mp .note-callout-abstract .note-callout-content p {margin:0;padding:0;font-size:15px;line-height:30px;letter-spacing:0;color:#000;text-align:left;text-indent:0;}
+.note-to-mp .note-callout-abstract .note-callout-content pre {margin:0;}
+.note-to-mp .note-callout-abstract .note-callout-content code {font:inherit;color:inherit;white-space:pre-wrap;overflow-wrap:anywhere;}
+.note-to-mp .note-callout-abstract .note-callout-content strong {color:#000;}
+/* 多列并排图：等宽列，每列左右 4px，邻图间距 8px，保留原比例。 */
+.note-to-mp .wl-columns {display:flex;justify-content:space-between;align-items:flex-start;margin:0 0 18px;padding:0;width:100%;box-sizing:border-box;}
+.note-to-mp .wl-column {display:block;flex:1 1 0%;min-width:0;margin:0;padding:0 4px;box-sizing:border-box;}
+.note-to-mp .wl-column p {margin:0;padding:0;line-height:0;}
+.note-to-mp .wl-column img {display:block;width:100%;max-width:100%;height:auto;margin:0;border:0;border-radius:0;box-shadow:none;}
+
+/* 竖屏长图卡：完整原图放入竖向滚动视窗，样式随富文本一起复制。 */
+.note-to-mp .wl-long-image {display:block;width:calc(100% - 16px);max-width:none;margin:24px 8px 32px;padding:0;box-sizing:border-box;}
+.note-to-mp .wl-long-image-title {display:block;margin:0;padding:6px 12px;border:1.5px dashed rgba(140,120,220,.32);border-bottom:0;border-radius:10px 10px 0 0;background:rgba(140,120,220,.03);box-sizing:border-box;font-size:16px;line-height:32px;color:#000;text-align:left;}
+.note-to-mp .wl-long-image-content {display:block;height:420px;max-height:80vw;overflow-y:auto;overflow-x:hidden;width:100%;padding:0 6px;overscroll-behavior:contain;border:1.5px dashed rgba(140,120,220,.32);border-radius:0 0 10px 10px;background:rgba(140,120,220,.03);box-shadow:0 4px 16px rgba(140,140,160,.08);box-sizing:border-box;font-size:0;line-height:0;scrollbar-width:thin;scrollbar-color:rgba(137,130,153,.38) transparent;scrollbar-gutter:stable;}
+.note-to-mp .wl-long-image-content p {margin:0;padding:0;line-height:0;}
+.note-to-mp .wl-long-image-content img {display:block;width:100%;max-width:100%;height:auto;margin:0;border:0;border-radius:0;padding:0;box-shadow:none;vertical-align:top;}
+
+.note-to-mp .note-callout-abstract .note-callout-content li,.note-to-mp .note-callout-abstract .note-callout-content a {font-size:15px;line-height:30px;color:#000;}
+.note-to-mp .note-callout-abstract .note-callout-content ul,.note-to-mp .note-callout-abstract .note-callout-content ol,.note-to-mp .note-callout-abstract .note-callout-content li {margin-block:0;}
+
+/* 可选结尾署名模块：与正文保持统一左右 8px 缩进。 */
+.note-to-mp .wl-footer {margin:0;padding:0;background:#fff;box-sizing:border-box;}
+.note-to-mp .wl-footer-author {margin:16px 8px 10px;padding:0;font-size:14px;line-height:2;letter-spacing:1px;color:#b2b2b2;font-weight:400;text-align:left;text-align-last:left;text-indent:0;}
+.note-to-mp .wl-footer-divider {margin:10px 8px;padding:0;border:0;border-top:1px dotted #d9d2d2;height:1px;background:transparent;}
+.note-to-mp .wl-footer-copy {margin:0;padding:8px 0;}
+.note-to-mp .wl-footer-lead {margin:0 8px;padding:0;font-size:15px;line-height:28px;letter-spacing:1px;color:#808080;text-align:center;text-align-last:center;text-indent:0;}
+.note-to-mp .wl-footer-highlight {color:#a28cb4;font-style:italic;}
+.note-to-mp .wl-footer-note {margin:0 8px;padding:0;font-size:14px;line-height:28px;letter-spacing:1px;color:#808080;text-align:center;text-align-last:center;text-indent:0;}
+.note-to-mp .wl-footer-badge {margin:10px 8px;padding:0;text-align:center;}
+.note-to-mp .wl-footer-badge img {display:block;width:100%;max-width:578px;height:auto;margin:0 auto;border:0;border-radius:0;padding:0;box-shadow:none;}
