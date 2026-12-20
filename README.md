@@ -5,8 +5,8 @@
 #### 我自己真实跑通、反复用过的AI工作流，都收在这里
 
 [![License](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](./LICENSE)
-[![Workflows](https://img.shields.io/badge/Workflows-18-3B82F6?style=for-the-badge)](#-skills)
-[![Skills](https://img.shields.io/badge/Skills-24-10B981?style=for-the-badge)](./registry.json)
+[![Workflows](https://img.shields.io/badge/Workflows-19-3B82F6?style=for-the-badge)](#-skills)
+[![Skills](https://img.shields.io/badge/Skills-25-10B981?style=for-the-badge)](./registry.json)
 [![Registry](https://img.shields.io/badge/Registry-catalog--first-F59E0B?style=for-the-badge)](./registry.json)
 [![First Star](https://img.shields.io/badge/First_Star-Humanize_PPT-8B5CF6?style=for-the-badge)](https://github.com/LearnPrompt/humanize-ppt)
 
@@ -45,6 +45,7 @@
 | ⌨️ [**4:3 窗口快捷键 Window43**](#window43) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | macOS 小工具，一个快捷键把窗口摆回录屏位置和大小，默认4:3，换屏幕自动适配 | [collection-native](./skills/ops/window43/SKILL.md) |
 | 🎬 [**Chrome 录屏比例模式**](#chrome-recording-mode) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | Chrome 扩展：无地址栏独立录屏窗，支持 4:3/16:9/9:16 等 6 种比例并点选隐藏侧栏 | [collection-native](./skills/media/chrome-recording-mode/SKILL.md) |
 | 📝 [**公众号本地排版 wechat-layout**](#wechat-layout) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | Markdown/飞书转离线公众号富文本页，一键复制，含长图滚动、外链防检测与素材分包 | [collection-native](./skills/content/wechat-layout/SKILL.md) |
+| 🎞️ [**A-roll / B-roll 标准视频脚本**](#video-script-aroll-broll) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | 五段结构 + 露脸三色 + 逐镜参考图与 BGM/音效卡点 + 同步提词器 + 零依赖 Python 机检 | [collection-native](./skills/content/video-script-aroll-broll/SKILL.md) |
 | 📥 [**微信公众号视频下载**](#wechat-article-video-download) | [![](https://img.shields.io/github/stars/LearnPrompt/carl-skills?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/carl-skills) | 给一个公众号文章链接，按正文序号抓出视频并验证文件 | [collection-native](./skills/media/wechat-article-video-download/SKILL.md) |
 | 🤝 [**搭子 dazi**](#partner-skill) | [![](https://img.shields.io/github/stars/LearnPrompt/partner-skill?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/partner-skill) | 让Claude和Codex结对开发，分工、互查、合并一条线 | [canonical](https://github.com/LearnPrompt/partner-skill) |
 | 🔪 [**庖丁 paoding**](#paoding) | [![](https://img.shields.io/github/stars/LearnPrompt/paoding-skill?style=flat&label=%E2%98%85&color=555)](https://github.com/LearnPrompt/paoding-skill) | 零API拆解任何博主的爆款打法，蒸馏成可安装的内容教练 | [canonical](https://github.com/LearnPrompt/paoding-skill) |
@@ -66,7 +67,7 @@ npx skills add LearnPrompt/carl-skills --skill skill-slimming -g
 
 这条命令会读取仓库目录来发现Skill，但只把`skill-slimming`这一个完整目录安装到Agent，不会把Carl Skills里的其他Skill一起启用。
 
-Skill 瘦身包含本地复审网页、状态服务和参考合同，不能只下载raw `SKILL.md`。因此它暂不支持Hermes的单文件raw安装；否则能看到提示词，却缺少实际运行层。文件整理、微信公众号视频下载、Window43、Chrome 录屏比例模式和公众号本地排版也是同一套装法，把`--skill`换成对应名称即可。
+Skill 瘦身包含本地复审网页、状态服务和参考合同，不能只下载raw `SKILL.md`。因此它暂不支持Hermes的单文件raw安装；否则能看到提示词，却缺少实际运行层。文件整理、微信公众号视频下载、Window43、Chrome 录屏比例模式、公众号本地排版和 A-roll / B-roll 标准视频脚本也是同一套装法，把`--skill`换成对应名称即可。
 
 ### 装这个目录里的全部可安装skill
 
@@ -509,6 +510,42 @@ npx skills add LearnPrompt/carl-skills --skill wechat-layout -g
 <table>
 <tr><td>
 
+<a id="video-script-aroll-broll"></a>
+
+### 🎞️ A-roll / B-roll 标准视频脚本（video-script-aroll-broll）
+
+> *"一份好脚本不是写给作者自嗨的，是拍的时候照着念、剪的时候照着切、发的时候直接复制。"*
+
+把代码动画、AI 工具实操和产品演示视频的策划、拍摄、剪辑交接统一成同一份 Markdown 规范：顶部严格按「封面 → 文案 → 标题 → tag → 脚本」五段分离平台包装，主体采用「字幕｜画面｜备注」三列表格，配合标黄全屏真人 / 标蓝 30% 小圆窗 / 无底色纯 B-roll 三色规则、逐镜参考图、BGM/音效卡点，以及文末 100% 同步的纯净提词器口播稿。
+
+配套零依赖 Python 3 自动机检脚本 `check_standard_script.py`，在交稿前自动卡死五段顺序、小红书 ≤20 字与视频号 6–16 字标题上限、文案禁混 `#tag`、三列表格、露脸三色与音效标注、以及提词器同步度。
+
+**适合**
+
+- 做代码动画、AI 工具教程、3D 演示或产品评测视频，需要高频协同拍摄与剪辑
+- 经常在多平台分发，需要严格卡死标题字数、文案纯净度与话题标签分离
+- 希望用自动脚本替人工核对格式与提词器同步，避免返工
+
+**不适合**
+
+- 纯图文公众号排版或无分镜需求的即兴口播提纲
+- 只改单句台词的微调场景
+
+```bash
+npx skills add LearnPrompt/carl-skills --skill video-script-aroll-broll -g
+```
+
+[![Repo](https://img.shields.io/badge/GitHub-carl--skills-111827?style=flat-square&logo=github)](https://github.com/LearnPrompt/carl-skills)
+[![Install](https://img.shields.io/badge/Install-skill_folder-10B981?style=flat-square)](./skills/content/video-script-aroll-broll/SKILL.md)
+
+→ [SKILL.md](./skills/content/video-script-aroll-broll/SKILL.md) · [模板与样例](./skills/content/video-script-aroll-broll/references/template.md) · [机检脚本](./skills/content/video-script-aroll-broll/scripts/check_standard_script.py)
+
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+
 <a id="wechat-article-video-download"></a>
 
 ### 📥 微信公众号视频下载
@@ -764,7 +801,7 @@ npx skills add LearnPrompt/loop-engineering --skill loop-engineering -g
 - 应该用`raw_skill_url`还是完整`skill-folder`安装
 - 外部canonical skill当前索引到哪个`source_commit`
 - collection-native skill在本仓库的哪个`canonical_path`
-- 24个实际Skill如何通过`catalog_anchor`映射到上面的18个工作流卡片
+- 25个实际Skill如何通过`catalog_anchor`映射到上面的19个工作流卡片
 
 如果你只装一个skill，不需要关心registry。单文件Skill可以装raw `SKILL.md`；带脚本和资源的Skill要用目录感知安装器并通过`--skill`只选择目标项。
 
@@ -779,7 +816,7 @@ npx skills add LearnPrompt/loop-engineering --skill loop-engineering -g
 - [x] 将Humanize PPT安装入口改回canonical repo，避免collection mirror版本同步问题
 - [x] 将CC Harness Skills按suite统一分组
 - [x] 收录班门家族（鲁班/庖丁/搭子/蔡伦/愚公/阿福/Irasutoya配图）并为每项提供独立卡片
-- [x] 保证18个工作流目录、18张README卡片和24个Registry Skill自动对账
+- [x] 保证19个工作流目录、19张README卡片和25个Registry Skill自动对账
 - [x] 收录首个collection-native skill：Skill 瘦身
 - [ ] 给每个active skill补真实案例截图和更具体的使用入口
 

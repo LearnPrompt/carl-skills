@@ -3,8 +3,8 @@
   "description": "Real-world AI workflows for creators.",
   "homepage": "https://github.com/LearnPrompt/carl-skills",
   "license": "MIT",
-  "version": "0.11.0",
-  "updated": "2026-12-13",
+  "version": "0.12.0",
+  "updated": "2026-12-20",
   "model": "catalog-first",
   "install_logic": "Carl Skills is the catalog. Each entry declares either a raw_skill_url or a folder-aware install_mode/install_command; collection-native skills are maintained directly under this repository's skills directory.",
   "catalog_order": [
@@ -19,6 +19,7 @@
     "window43",
     "chrome-recording-mode",
     "wechat-layout",
+    "video-script-aroll-broll",
     "wechat-article-video-download",
     "partner-skill",
     "paoding",
@@ -375,6 +376,23 @@
       "install_command": "npx skills add LearnPrompt/carl-skills --skill wechat-layout -g",
       "hermes_installable": false,
       "hermes_skip_reason": "含 Python 渲染脚本、样式与离线网页模板，raw SKILL.md 装不全"
+    },
+    {
+      "id": "video-script-aroll-broll",
+      "name": "A-roll / B-roll 标准视频脚本",
+      "status": "active",
+      "category": "content",
+      "catalog_anchor": "video-script-aroll-broll",
+      "summary": "代码动画与工具教程的 A-roll / B-roll 标准视频脚本规范：五段结构、露脸三色、逐镜参考图、BGM/音效卡点、同步提词器与零依赖自动格式检查器。",
+      "canonical_repo": "https://github.com/LearnPrompt/carl-skills",
+      "canonical_branch": "main",
+      "canonical_path": "skills/content/video-script-aroll-broll/SKILL.md",
+      "distribution": "collection-native",
+      "installable": true,
+      "install_mode": "skill-folder",
+      "install_command": "npx skills add LearnPrompt/carl-skills --skill video-script-aroll-broll -g",
+      "hermes_installable": false,
+      "hermes_skip_reason": "含模板参考文档与 Python 自动检查脚本，raw SKILL.md 装不全"
     },
     {
       "id": "afu-llm-todo",
