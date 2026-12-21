@@ -24,6 +24,12 @@ jobs:
           # The ubuntu 3.9 leg already guards the syntax floor.
           - os: macos-latest
             python-version: "3.9"
+          # ubuntu-latest is 26.04, which has no setup-python 3.9 build.
+          - os: ubuntu-latest
+            python-version: "3.9"
+        include:
+          - os: ubuntu-24.04
+            python-version: "3.9"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
